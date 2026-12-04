@@ -1,0 +1,1045 @@
+timestamp,session_id,condition,interface,bssid,ssid,frequency_mhz,rssi_dbm
+2026-11-19T02:09:29.199784+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-11-19T02:09:29.199784+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T02:09:29.199784+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-56.00
+2026-11-19T02:09:29.199784+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:09:29.199784+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:09:29.199784+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:09:33.913748+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:09:33.913748+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T02:09:33.913748+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:09:40.711205+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-11-19T02:09:40.711205+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T02:09:40.711205+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-55.00
+2026-11-19T02:09:40.711205+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:09:40.711205+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-83.00
+2026-11-19T02:09:40.711205+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:09:45.379915+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-11-19T02:09:45.379915+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:09:45.379915+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:09:52.167810+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:09:52.167810+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T02:09:52.167810+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T02:09:52.167810+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:09:52.167810+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T02:09:52.167810+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:09:56.874569+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:09:56.874569+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:09:56.874569+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:10:03.671313+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:10:03.671313+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T02:10:03.671313+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-54.00
+2026-11-19T02:10:03.671313+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:10:03.671313+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:10:08.320717+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:10:08.320717+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:10:08.320717+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:10:15.155127+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:10:15.155127+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T02:10:15.155127+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-54.00
+2026-11-19T02:10:15.155127+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-76.00
+2026-11-19T02:10:15.155127+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:10:19.479687+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-11-19T02:10:19.479687+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:10:19.479687+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-81.00
+2026-11-19T02:10:26.319758+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-11-19T02:10:26.319758+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T02:10:26.319758+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-54.00
+2026-11-19T02:10:26.319758+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:10:26.319758+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-83.00
+2026-11-19T02:10:30.648901+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-11-19T02:10:30.648901+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:10:30.648901+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:10:37.495867+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T02:10:37.495867+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T02:10:37.495867+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-54.00
+2026-11-19T02:10:37.495867+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-76.00
+2026-11-19T02:10:37.495867+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-83.00
+2026-11-19T02:10:37.495867+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:10:42.112166+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:10:42.112166+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T02:10:42.112166+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:10:48.943190+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:10:48.943190+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T02:10:48.943190+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-54.00
+2026-11-19T02:10:48.943190+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:10:48.943190+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:10:48.943190+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:10:53.579828+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-11-19T02:10:53.579828+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-11-19T02:10:53.579828+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:11:00.399252+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:11:00.399252+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T02:11:00.399252+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-54.00
+2026-11-19T02:11:00.399252+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:11:00.399252+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:11:00.399252+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:11:05.048344+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:11:05.048344+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:11:05.048344+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:11:11.863256+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:11:11.863256+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T02:11:11.863256+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-53.00
+2026-11-19T02:11:11.863256+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-76.00
+2026-11-19T02:11:11.863256+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:11:11.863256+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:11:16.589889+05:30,51c4d939,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-11-19T02:11:16.589889+05:30,51c4d939,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:11:16.589889+05:30,51c4d939,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:11:23.391542+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:11:23.391542+05:30,51c4d939,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T02:11:23.391542+05:30,51c4d939,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-53.00
+2026-11-19T02:11:23.391542+05:30,51c4d939,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-76.00
+2026-11-19T02:11:23.391542+05:30,51c4d939,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-84.00
+2026-11-19T02:11:23.391542+05:30,51c4d939,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-38.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-73.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-39.00
+2026-11-19T02:18:34.367430+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-76.00
+2026-11-19T02:18:38.787418+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:18:38.787418+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:18:38.787418+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:18:38.787418+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-87.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-37.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-72.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-75.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-39.00
+2026-11-19T02:18:45.623428+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-76.00
+2026-11-19T02:18:50.280180+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-15.00
+2026-11-19T02:18:50.280180+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:18:50.280180+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:18:50.280180+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-87.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-37.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-74.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-39.00
+2026-11-19T02:18:57.127412+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:19:01.517015+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:19:01.517015+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:19:01.517015+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-77.00
+2026-11-19T02:19:01.517015+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:19:08.335048+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:19:08.335048+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-37.00
+2026-11-19T02:19:08.335048+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-49.00
+2026-11-19T02:19:08.335048+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-11-19T02:19:08.335048+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-74.00
+2026-11-19T02:19:08.335048+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:19:12.995766+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-37.00
+2026-11-19T02:19:12.995766+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:19:12.995766+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:19:12.995766+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-39.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-73.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:19:19.814998+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-46.00
+2026-11-19T02:19:24.170222+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-11-19T02:19:24.170222+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-59.00
+2026-11-19T02:19:24.170222+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-77.00
+2026-11-19T02:19:24.170222+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-49.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-38.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-66.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-74.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-76.00
+2026-11-19T02:19:30.991483+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-11-19T02:19:35.618156+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:19:35.618156+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-11-19T02:19:35.618156+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-77.00
+2026-11-19T02:19:35.618156+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-93.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-37.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-48.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-74.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-76.00
+2026-11-19T02:19:42.440368+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-11-19T02:19:46.806559+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:19:46.806559+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:19:46.806559+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:19:46.806559+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-37.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-51.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-73.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:19:53.623307+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T02:19:58.339774+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:19:58.339774+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:19:58.339774+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:19:58.339774+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:19:58.339774+05:30,bac48e8f,person_moving,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2437.0,-95.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-37.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-72.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-74.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:20:05.175731+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T02:20:09.845380+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-37.00
+2026-11-19T02:20:09.845380+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-49.00
+2026-11-19T02:20:09.845380+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:20:09.845380+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:20:09.845380+05:30,bac48e8f,person_moving,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2437.0,-95.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-36.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-48.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-72.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-74.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:20:16.655965+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-11-19T02:20:20.981655+05:30,bac48e8f,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:20:20.981655+05:30,bac48e8f,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T02:20:20.981655+05:30,bac48e8f,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T02:20:20.981655+05:30,bac48e8f,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:20:20.981655+05:30,bac48e8f,person_moving,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2437.0,-95.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-38.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-73.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-77.00
+2026-11-19T02:20:27.803734+05:30,bac48e8f,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T02:51:51.481145+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-11-19T02:51:51.481145+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-40.00
+2026-11-19T02:51:51.481145+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:51:51.481145+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T02:51:51.481145+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:51:55.813143+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-11-19T02:51:55.813143+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T02:51:55.813143+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:51:55.813143+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-91.00
+2026-11-19T02:52:02.615161+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:52:02.615161+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:52:02.615161+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:52:02.615161+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:52:02.615161+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:52:02.615161+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-11-19T02:52:07.335466+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-11-19T02:52:07.335466+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-11-19T02:52:07.335466+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-83.00
+2026-11-19T02:52:07.335466+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-91.00
+2026-11-19T02:52:14.143225+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-11-19T02:52:14.143225+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:52:14.143225+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:52:14.143225+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-11-19T02:52:14.143225+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:52:14.143225+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-11-19T02:52:18.748506+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:52:18.748506+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:52:18.748506+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-11-19T02:52:18.748506+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:52:25.599625+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:52:25.599625+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-40.00
+2026-11-19T02:52:25.599625+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-51.00
+2026-11-19T02:52:25.599625+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T02:52:25.599625+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:52:25.599625+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-34.00
+2026-11-19T02:52:29.915953+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:52:29.915953+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T02:52:29.915953+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:52:29.915953+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:52:36.727432+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-11-19T02:52:36.727432+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:52:36.727432+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:52:36.727432+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:52:36.727432+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:52:36.727432+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-48.00
+2026-11-19T02:52:41.383979+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:52:41.383979+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-11-19T02:52:41.383979+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:52:41.383979+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:52:48.192407+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:52:48.192407+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-39.00
+2026-11-19T02:52:48.192407+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-56.00
+2026-11-19T02:52:48.192407+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T02:52:48.192407+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:52:48.192407+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:52:52.873482+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-11-19T02:52:52.873482+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-11-19T02:52:52.873482+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-79.00
+2026-11-19T02:52:52.873482+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:52:59.695633+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-44.00
+2026-11-19T02:52:59.695633+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:52:59.695633+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-51.00
+2026-11-19T02:52:59.695633+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T02:52:59.695633+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:52:59.695633+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:53:04.321834+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-11-19T02:53:04.321834+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:53:04.321834+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:53:04.321834+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:53:11.143325+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-11-19T02:53:11.143325+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:53:11.143325+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:53:11.143325+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T02:53:11.143325+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-79.00
+2026-11-19T02:53:11.143325+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-45.00
+2026-11-19T02:53:15.793610+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-11-19T02:53:15.793610+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-11-19T02:53:15.793610+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T02:53:15.793610+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T02:53:22.603039+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:53:22.603039+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:53:22.603039+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:53:22.603039+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-11-19T02:53:22.603039+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-79.00
+2026-11-19T02:53:22.603039+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-45.00
+2026-11-19T02:53:27.258588+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T02:53:27.258588+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-11-19T02:53:27.258588+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:53:34.063535+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-11-19T02:53:34.063535+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-41.00
+2026-11-19T02:53:34.063535+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-46.00
+2026-11-19T02:53:34.063535+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:53:34.063535+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-77.00
+2026-11-19T02:53:34.063535+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T02:53:38.470463+05:30,1ba794bc,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-11-19T02:53:38.470463+05:30,1ba794bc,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-56.00
+2026-11-19T02:53:38.470463+05:30,1ba794bc,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T02:53:38.470463+05:30,1ba794bc,person_moving,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-87.00
+2026-11-19T02:53:45.314432+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-11-19T02:53:45.314432+05:30,1ba794bc,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-42.00
+2026-11-19T02:53:45.314432+05:30,1ba794bc,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-47.00
+2026-11-19T02:53:45.314432+05:30,1ba794bc,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T02:53:45.314432+05:30,1ba794bc,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-78.00
+2026-11-19T02:53:45.314432+05:30,1ba794bc,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:03:54.969049+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:03:54.969049+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-46.00
+2026-11-19T03:03:54.969049+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T03:03:54.969049+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-86.00
+2026-11-19T03:03:54.969049+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:03:59.589435+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:03:59.589435+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T03:03:59.589435+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:03:59.589435+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:04:06.417148+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:04:06.417148+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-46.00
+2026-11-19T03:04:06.417148+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T03:04:06.417148+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:04:06.417148+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:04:06.417148+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:04:11.060208+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:04:11.060208+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T03:04:11.060208+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:04:11.060208+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:04:17.872192+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:04:17.872192+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:04:17.872192+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-66.00
+2026-11-19T03:04:17.872192+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:04:17.872192+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-51.00
+2026-11-19T03:04:17.872192+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-11-19T03:04:22.547301+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:04:22.547301+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-11-19T03:04:22.547301+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-11-19T03:04:22.547301+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-87.00
+2026-11-19T03:04:29.378256+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:04:29.378256+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:04:29.378256+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-11-19T03:04:29.378256+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:04:29.378256+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:04:29.378256+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-11-19T03:04:33.688582+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:04:33.688582+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T03:04:33.688582+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:04:33.688582+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-91.00
+2026-11-19T03:04:40.519364+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:04:40.519364+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:04:40.519364+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-11-19T03:04:40.519364+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:04:40.519364+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:04:40.519364+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-11-19T03:04:45.157932+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:04:45.157932+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T03:04:45.157932+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T03:04:45.157932+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:04:51.975505+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:04:51.975505+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:04:51.975505+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-11-19T03:04:51.975505+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:04:51.975505+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:04:51.975505+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:04:56.626802+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:04:56.626802+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T03:04:56.626802+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:04:56.626802+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:05:03.423225+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:05:03.423225+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:05:03.423225+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-11-19T03:05:03.423225+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:05:03.423225+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:05:03.423225+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:05:08.101102+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:05:08.101102+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-56.00
+2026-11-19T03:05:08.101102+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:05:08.101102+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:05:14.904126+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-49.00
+2026-11-19T03:05:14.904126+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:05:14.904126+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-72.00
+2026-11-19T03:05:14.904126+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-86.00
+2026-11-19T03:05:14.904126+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:05:14.904126+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:05:19.563599+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:05:19.563599+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T03:05:19.563599+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:05:19.563599+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-93.00
+2026-11-19T03:05:26.398812+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:05:26.398812+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:05:26.398812+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T03:05:26.398812+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-85.00
+2026-11-19T03:05:26.398812+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:05:26.398812+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:05:30.726608+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:05:30.726608+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-11-19T03:05:30.726608+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-11-19T03:05:30.726608+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:05:37.552024+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-11-19T03:05:37.552024+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-45.00
+2026-11-19T03:05:37.552024+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-11-19T03:05:37.552024+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-86.00
+2026-11-19T03:05:37.552024+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:05:37.552024+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:05:41.891145+05:30,80f9970d,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:05:41.891145+05:30,80f9970d,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T03:05:41.891145+05:30,80f9970d,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:05:41.891145+05:30,80f9970d,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-87.00
+2026-11-19T03:05:48.694995+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:05:48.694995+05:30,80f9970d,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-46.00
+2026-11-19T03:05:48.694995+05:30,80f9970d,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-11-19T03:05:48.694995+05:30,80f9970d,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-86.00
+2026-11-19T03:05:48.694995+05:30,80f9970d,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-50.00
+2026-11-19T03:05:48.694995+05:30,80f9970d,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-40.00
+2026-11-19T03:11:50.207564+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-11-19T03:11:50.207564+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:11:50.207564+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T03:11:50.207564+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:11:50.207564+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-34.00
+2026-11-19T03:11:50.207564+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-79.00
+2026-11-19T03:11:54.620713+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:11:54.620713+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-59.00
+2026-11-19T03:11:54.620713+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:11:54.620713+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-91.00
+2026-11-19T03:12:01.440003+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:12:01.440003+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:12:01.440003+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T03:12:01.440003+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-53.00
+2026-11-19T03:12:01.440003+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:12:01.440003+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-79.00
+2026-11-19T03:12:06.156023+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:12:06.156023+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-61.00
+2026-11-19T03:12:06.156023+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:12:06.156023+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:12:12.994969+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:12:12.994969+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:12:12.994969+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T03:12:12.994969+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-53.00
+2026-11-19T03:12:12.994969+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:12:12.994969+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-80.00
+2026-11-19T03:12:17.680944+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:12:17.680944+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-59.00
+2026-11-19T03:12:17.680944+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:12:17.680944+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:12:24.471006+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:12:24.471006+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:12:24.471006+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T03:12:24.471006+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-53.00
+2026-11-19T03:12:24.471006+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:12:24.471006+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-82.00
+2026-11-19T03:12:29.131056+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:12:29.131056+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-59.00
+2026-11-19T03:12:29.131056+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:12:29.131056+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-89.00
+2026-11-19T03:12:35.919208+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:12:35.919208+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T03:12:35.919208+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T03:12:35.919208+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:12:35.919208+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:12:35.919208+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-80.00
+2026-11-19T03:12:40.291519+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:12:40.291519+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-63.00
+2026-11-19T03:12:40.291519+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:12:40.291519+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:12:47.103553+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:12:47.103553+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:12:47.103553+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T03:12:47.103553+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:12:47.103553+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:12:47.103553+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-82.00
+2026-11-19T03:12:51.453621+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-39.00
+2026-11-19T03:12:51.453621+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-60.00
+2026-11-19T03:12:51.453621+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:12:51.453621+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:12:58.263955+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-11-19T03:12:58.263955+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:12:58.263955+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-11-19T03:12:58.263955+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:12:58.263955+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:12:58.263955+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-82.00
+2026-11-19T03:13:02.926191+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:13:02.926191+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-60.00
+2026-11-19T03:13:02.926191+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:13:02.926191+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-85.00
+2026-11-19T03:13:09.726473+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:13:09.726473+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-43.00
+2026-11-19T03:13:09.726473+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T03:13:09.726473+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:13:09.726473+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:13:09.726473+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-81.00
+2026-11-19T03:13:14.449294+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:13:14.449294+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-63.00
+2026-11-19T03:13:14.449294+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:13:14.449294+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-87.00
+2026-11-19T03:13:21.247217+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T03:13:21.247217+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:13:21.247217+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-11-19T03:13:21.247217+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:13:21.247217+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-11-19T03:13:21.247217+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-80.00
+2026-11-19T03:13:25.861858+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:13:25.861858+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-59.00
+2026-11-19T03:13:25.861858+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:13:25.861858+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-91.00
+2026-11-19T03:13:32.692397+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-11-19T03:13:32.692397+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:13:32.692397+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T03:13:32.692397+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-52.00
+2026-11-19T03:13:32.692397+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:13:32.692397+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-81.00
+2026-11-19T03:13:37.027953+05:30,e3382dbe,person_stationary,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-43.00
+2026-11-19T03:13:37.027953+05:30,e3382dbe,person_stationary,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-58.00
+2026-11-19T03:13:37.027953+05:30,e3382dbe,person_stationary,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-11-19T03:13:37.027953+05:30,e3382dbe,person_stationary,wlx00ada730f850,ae:af:25:cd:4f:25,realme 9 Pro 5G,2462.0,-95.00
+2026-11-19T03:13:43.859248+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-11-19T03:13:43.859248+05:30,e3382dbe,person_stationary,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5785.0,-44.00
+2026-11-19T03:13:43.859248+05:30,e3382dbe,person_stationary,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-11-19T03:13:43.859248+05:30,e3382dbe,person_stationary,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5745.0,-51.00
+2026-11-19T03:13:43.859248+05:30,e3382dbe,person_stationary,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-36.00
+2026-11-19T03:13:43.859248+05:30,e3382dbe,person_stationary,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5220.0,-82.00
+2026-12-01T03:07:21.031918+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T03:07:21.031918+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-53.00
+2026-12-01T03:07:21.031918+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-34.00
+2026-12-01T03:07:21.031918+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-74.00
+2026-12-01T03:07:21.031918+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-38.00
+2026-12-01T03:07:21.031918+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T03:07:25.703401+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T03:07:25.703401+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T03:07:25.703401+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T03:07:25.703401+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-57.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-52.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-35.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-38.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T03:07:32.519193+05:30,a88ca1f8,person_moving,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T03:07:36.819547+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T03:07:36.819547+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-12-01T03:07:36.819547+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-75.00
+2026-12-01T03:07:36.819547+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-75.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-35.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-49.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T03:07:43.653838+05:30,a88ca1f8,person_moving,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T03:07:48.282766+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-12-01T03:07:48.282766+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-12-01T03:07:48.282766+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-12-01T03:07:48.282766+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-43.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-37.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T03:07:55.082333+05:30,a88ca1f8,person_moving,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T03:07:59.382988+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T03:07:59.382988+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-12-01T03:07:59.382988+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-12-01T03:07:59.382988+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:08:06.213052+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-12-01T03:08:06.213052+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T03:08:06.213052+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-34.00
+2026-12-01T03:08:06.213052+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T03:08:06.213052+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-12-01T03:08:06.213052+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-81.00
+2026-12-01T03:08:10.843290+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T03:08:10.843290+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-12-01T03:08:10.843290+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-12-01T03:08:10.843290+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T03:08:17.669835+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-12-01T03:08:17.669835+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:08:17.669835+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-34.00
+2026-12-01T03:08:17.669835+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-12-01T03:08:17.669835+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-39.00
+2026-12-01T03:08:17.669835+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T03:08:22.301375+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T03:08:22.301375+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T03:08:22.301375+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T03:08:22.301375+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:08:29.125748+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T03:08:29.125748+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:08:29.125748+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-34.00
+2026-12-01T03:08:29.125748+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T03:08:29.125748+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-48.00
+2026-12-01T03:08:29.125748+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T03:08:33.759097+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T03:08:33.759097+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T03:08:33.759097+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-73.00
+2026-12-01T03:08:33.759097+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:08:40.597407+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T03:08:40.597407+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:08:40.597407+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-34.00
+2026-12-01T03:08:40.597407+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T03:08:40.597407+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-41.00
+2026-12-01T03:08:40.597407+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T03:08:45.228149+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-35.00
+2026-12-01T03:08:45.228149+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-12-01T03:08:45.228149+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-12-01T03:08:45.228149+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-75.00
+2026-12-01T03:08:52.030881+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-12-01T03:08:52.030881+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:08:52.030881+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-37.00
+2026-12-01T03:08:52.030881+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T03:08:52.030881+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-44.00
+2026-12-01T03:08:52.030881+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T03:08:56.346140+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T03:08:56.346140+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-12-01T03:08:56.346140+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-12-01T03:08:56.346140+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:09:03.165457+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-43.00
+2026-12-01T03:09:03.165457+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:09:03.165457+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-34.00
+2026-12-01T03:09:03.165457+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T03:09:03.165457+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-44.00
+2026-12-01T03:09:03.165457+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T03:09:07.498996+05:30,a88ca1f8,person_moving,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T03:09:07.498996+05:30,a88ca1f8,person_moving,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-12-01T03:09:07.498996+05:30,a88ca1f8,person_moving,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-71.00
+2026-12-01T03:09:07.498996+05:30,a88ca1f8,person_moving,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T03:09:14.317137+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-50.00
+2026-12-01T03:09:14.317137+05:30,a88ca1f8,person_moving,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T03:09:14.317137+05:30,a88ca1f8,person_moving,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-35.00
+2026-12-01T03:09:14.317137+05:30,a88ca1f8,person_moving,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-12-01T03:09:14.317137+05:30,a88ca1f8,person_moving,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-44.00
+2026-12-01T03:09:14.317137+05:30,a88ca1f8,person_moving,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-81.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-43.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:18:06.997434+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:18:11.637299+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:18:11.637299+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:18:11.637299+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:18:11.637299+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T23:18:11.637299+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-87.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-44.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:18:18.503118+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:18:23.157403+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:18:23.157403+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:18:23.157403+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-56.00
+2026-12-01T23:18:23.157403+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T23:18:23.157403+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-87.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-73.00
+2026-12-01T23:18:30.005275+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:18:34.351094+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:18:34.351094+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:18:34.351094+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T23:18:34.351094+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:18:34.351094+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-95.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-62.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:18:41.197379+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:18:45.853202+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:18:45.853202+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:18:45.853202+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T23:18:45.853202+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:18:45.853202+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-87.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-62.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-44.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-73.00
+2026-12-01T23:18:52.701191+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:18:57.028988+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:18:57.028988+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:18:57.028988+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-57.00
+2026-12-01T23:18:57.028988+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:18:57.028988+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-95.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-44.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:19:03.877073+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:19:08.524940+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:19:08.524940+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:19:08.524940+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T23:19:08.524940+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T23:19:08.524940+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-95.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-44.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:19:15.365628+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:19:20.036579+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:19:20.036579+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:19:20.036579+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-12-01T23:19:20.036579+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T23:19:20.036579+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-93.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-73.00
+2026-12-01T23:19:26.916625+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-92.00
+2026-12-01T23:19:31.228844+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:19:31.228844+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:19:31.228844+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T23:19:31.228844+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:19:31.228844+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-93.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:19:38.085311+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:19:42.716191+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:19:42.716191+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:19:42.716191+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-52.00
+2026-12-01T23:19:42.716191+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:19:42.716191+05:30,deadaee5,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-93.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-61.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:19:49.572642+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-92.00
+2026-12-01T23:19:54.210189+05:30,deadaee5,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-67.00
+2026-12-01T23:19:54.210189+05:30,deadaee5,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-23.00
+2026-12-01T23:19:54.210189+05:30,deadaee5,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-51.00
+2026-12-01T23:19:54.210189+05:30,deadaee5,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-81.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-62.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-45.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-36.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-47.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-74.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-92.00
+2026-12-01T23:20:01.070022+05:30,deadaee5,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:34:04.677188+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-12-01T23:34:04.677188+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-12-01T23:34:04.677188+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-40.00
+2026-12-01T23:34:04.677188+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:34:04.677188+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:34:04.677188+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-75.00
+2026-12-01T23:34:09.006480+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:34:09.006480+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-29.00
+2026-12-01T23:34:09.006480+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:34:09.006480+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:34:09.006480+05:30,369d8e91,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-91.00
+2026-12-01T23:34:09.006480+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:34:15.853184+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:34:20.490244+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:34:20.490244+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-12-01T23:34:20.490244+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:34:20.490244+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T23:34:20.490244+05:30,369d8e91,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-91.00
+2026-12-01T23:34:20.490244+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-84.00
+2026-12-01T23:34:27.324613+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-92.00
+2026-12-01T23:34:31.628488+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:34:31.628488+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T23:34:31.628488+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-12-01T23:34:31.628488+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:34:31.628488+05:30,369d8e91,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-91.00
+2026-12-01T23:34:31.628488+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-40.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:34:38.469764+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:34:42.804675+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:34:42.804675+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:34:42.804675+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:34:42.804675+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:34:42.804675+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:34:49.644943+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:34:54.269986+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:34:54.269986+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:34:54.269986+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:34:54.269986+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-81.00
+2026-12-01T23:34:54.269986+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-87.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:35:01.117020+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:35:05.782111+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:35:05.782111+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-12-01T23:35:05.782111+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-57.00
+2026-12-01T23:35:05.782111+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:35:05.782111+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-93.00
+2026-12-01T23:35:05.782111+05:30,369d8e91,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-95.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:35:12.604644+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:35:17.230795+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:35:17.230795+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:35:17.230795+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:35:17.230795+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-95.00
+2026-12-01T23:35:17.230795+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:35:17.230795+05:30,369d8e91,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-95.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:35:24.037428+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:35:28.378563+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:35:28.378563+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-12-01T23:35:28.378563+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:35:28.378563+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-85.00
+2026-12-01T23:35:28.378563+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-93.00
+2026-12-01T23:35:28.378563+05:30,369d8e91,empty_room,wlx00ada730f850,42:88:3a:c1:6d:7a,OPPO K14 5G j33k,2437.0,-95.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-93.00
+2026-12-01T23:35:35.253488+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:35:39.913993+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:35:39.913993+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-27.00
+2026-12-01T23:35:39.913993+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:35:39.913993+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:35:39.913993+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-75.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:35:46.756871+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:35:51.099437+05:30,369d8e91,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:35:51.099437+05:30,369d8e91,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-15.00
+2026-12-01T23:35:51.099437+05:30,369d8e91,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:35:51.099437+05:30,369d8e91,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:35:51.099437+05:30,369d8e91,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-46.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:35:57.933425+05:30,369d8e91,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-75.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:36:54.861973+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:36:59.482503+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:36:59.482503+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T23:36:59.482503+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-53.00
+2026-12-01T23:36:59.482503+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:36:59.482503+05:30,f0ba6f5f,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-95.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:37:06.349735+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:37:11.001056+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:37:11.001056+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:37:11.001056+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:37:11.001056+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-81.00
+2026-12-01T23:37:11.001056+05:30,f0ba6f5f,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-95.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-38.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:37:17.813389+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:37:22.141289+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:37:22.141289+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-15.00
+2026-12-01T23:37:22.141289+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:37:22.141289+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-81.00
+2026-12-01T23:37:22.141289+05:30,f0ba6f5f,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-95.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:37:28.973122+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:37:33.629435+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:37:33.629435+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T23:37:33.629435+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-12-01T23:37:33.629435+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:37:33.629435+05:30,f0ba6f5f,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-93.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-68.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-38.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:37:40.456426+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:37:45.124152+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:37:45.124152+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:37:45.124152+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:37:45.124152+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:37:45.124152+05:30,f0ba6f5f,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-93.00
+2026-12-01T23:37:45.124152+05:30,f0ba6f5f,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-95.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:37:51.917207+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:37:56.243755+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:37:56.243755+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:37:56.243755+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:37:56.243755+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-79.00
+2026-12-01T23:37:56.243755+05:30,f0ba6f5f,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-93.00
+2026-12-01T23:37:56.243755+05:30,f0ba6f5f,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-95.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:38:03.136282+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:38:07.772695+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:38:07.772695+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:38:07.772695+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-55.00
+2026-12-01T23:38:07.772695+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:38:07.772695+05:30,f0ba6f5f,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-93.00
+2026-12-01T23:38:07.772695+05:30,f0ba6f5f,empty_room,wlx00ada730f850,1e:a5:59:4a:54:2c,Galaxy S25 FE 9A37,2417.0,-95.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-69.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:38:14.653501+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:38:19.294031+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:38:19.294031+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T23:38:19.294031+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:38:19.294031+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-48.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-38.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
+2026-12-01T23:38:26.165846+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:38:30.813421+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-63.00
+2026-12-01T23:38:30.813421+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-33.00
+2026-12-01T23:38:30.813421+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:38:30.813421+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-83.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-39.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-77.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-82.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-24.00
+2026-12-01T23:38:37.693138+05:30,f0ba6f5f,empty_room,wlp45s0,20:b5:c6:c5:6a:60,JioAirfiberA6,5805.0,-94.00
+2026-12-01T23:38:42.007726+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-59.00
+2026-12-01T23:38:42.007726+05:30,f0ba6f5f,empty_room,wlx00ada730f850,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-31.00
+2026-12-01T23:38:42.007726+05:30,f0ba6f5f,empty_room,wlx00ada730f850,a8:da:0c:90:2a:2e,Potato,2462.0,-54.00
+2026-12-01T23:38:42.007726+05:30,f0ba6f5f,empty_room,wlx00ada730f850,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-81.00
+2026-12-01T23:38:42.007726+05:30,f0ba6f5f,empty_room,wlx00ada730f850,8a:4f:66:53:36:41,AirFiber-Shoh2x,2462.0,-95.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,a2:ca:e7:c2:34:cd,JioFiber-t4V49,2412.0,-70.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2e,Potato,2462.0,-47.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,8a:70:56:e3:24:9d,JioFiber-oc39O,5220.0,-38.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,a8:da:0c:90:2a:2f,JioFiber-UGJuh_5G,5180.0,-48.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,32:ed:59:51:1b:f0,realme 9 Pro 5G,2462.0,-76.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,aa:ca:e7:c2:34:ce,JioFiber-t4V49,5785.0,-83.00
+2026-12-01T23:38:48.796852+05:30,f0ba6f5f,empty_room,wlp45s0,82:70:56:e3:24:9c,JioFiber-oc39O,2437.0,-25.00
